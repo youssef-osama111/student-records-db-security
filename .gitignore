@@ -1,0 +1,18 @@
+# SQL Server
+*.mdf
+*.ldf
+*.bak
+*.trn
+*.log
+
+# Visual Studio / C#
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.csproj.user
+
+# OS
+.DS_Store
+Thumbs.db
