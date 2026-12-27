@@ -31,13 +31,16 @@ Triggers on `GRADES`, `ATTENDANCE`, `STUDENT`, `INSTRUCTOR`, `COURSE` and `ENROL
 ## Repository layout
 
 ```
-sql/01_schema.sql                         tables, constraints, indexes
-sql/02_rbac.sql                           roles, grants, role-scoped views and procedures
-sql/03_flow_control_mls.sql               clearance functions, MLS views, flow checks, audit log, declassification triggers
-sql/04_access_matrix_report.sql           full subject x object access matrix
-sql/05_inference_control_encryption.sql   master key, certificate, AES-256 key, inference control, restricted views
-sql/99_test_data.sql                      sample student, instructor, course and enrollment
-src/FlowControlGui.cs                     WinForms client helper for the same checks
+01_schema.sql                         tables, constraints, indexes
+02_rbac.sql                           roles, grants, role-scoped views and procedures
+03_flow_control_mls.sql               clearance functions, MLS views, flow checks, audit log, declassification triggers
+04_access_matrix_report.sql           full subject x object access matrix
+05_inference_control_encryption.sql   master key, certificate, AES-256 key, inference control, restricted views
+99_test_data.sql                      sample student, instructor, course and enrollment
+FlowControlGui.cs                     WinForms client helper for the same checks
+README.md                             this file
+
+
 ```
 
 ## How to run
